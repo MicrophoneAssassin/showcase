@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Things we've built</title>
+<style>
+:root { color-scheme: light dark; --bg:#f6f5f2; --card:#fff; --ink:#1d1d1f; --mute:#62626a; --line:#e2e0da; --accent:#3457d5; }
+@media (prefers-color-scheme: dark) { :root { --bg:#141416; --card:#1e1e22; --ink:#eee; --mute:#a5a5ad; --line:#303036; --accent:#8aa2ff; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui,sans-serif; }
+main { max-width:1100px; margin:0 auto; padding:40px 20px; }
+h1 { margin:0; font-size:2rem; }
+h2 { margin:40px 0 16px; font-size:1.25rem; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:20px; }
+article { display:flex; flex-direction:column; background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+.pic { display:flex; align-items:center; justify-content:center; aspect-ratio:16/9; background:#101014; color:#eee; font-size:1.4rem; font-weight:600; text-decoration:none; }
+.pic img { width:100%; height:100%; object-fit:contain; }
+h3 { margin:14px 16px 0; font-size:1.05rem; }
+p { margin:6px 16px 14px; color:var(--mute); }
+nav { display:flex; gap:10px; margin:auto 16px 16px; }
+nav a { padding:6px 12px; border:1px solid var(--line); border-radius:8px; color:var(--accent); text-decoration:none; font-size:.9rem; }
+nav a.main { background:var(--accent); border-color:var(--accent); color:var(--bg); }
+footer { margin-top:40px; color:var(--mute); font-size:.85rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Things we've built</h1>
+<h2>Windows apps</h2><div class="grid"><article><a class="pic" href="https://github.com/MicrophoneAssassin/OneMoreEpisode"><img src="https://raw.githubusercontent.com/MicrophoneAssassin/OneMoreEpisode/main/docs/screenshots/movies.png" alt="One More Episode" loading="lazy"></a><h3>One More Episode</h3><p>A lightweight media center for your own movie and TV files. It tracks what you&#x27;ve watched and where you left off; VLC does the playing.</p><nav><a class="main" href="https://github.com/MicrophoneAssassin/OneMoreEpisode/releases/latest">Download</a><a href="https://github.com/MicrophoneAssassin/OneMoreEpisode">View on GitHub</a></nav></article><article><a class="pic" href="https://github.com/MicrophoneAssassin/Heft"><img src="https://raw.githubusercontent.com/MicrophoneAssassin/Heft/main/docs/images/folders.png" alt="Heft" loading="lazy"></a><h3>Heft</h3><p>A fast, ad-free disk space analyzer. It shows what&#x27;s filling a drive as a folder list beside a color-coded map.</p><nav><a class="main" href="https://github.com/MicrophoneAssassin/Heft/releases/latest">Download</a><a href="https://github.com/MicrophoneAssassin/Heft">View on GitHub</a></nav></article><article><a class="pic" href="https://github.com/MicrophoneAssassin/TouchThatDial"><img src="https://raw.githubusercontent.com/MicrophoneAssassin/TouchThatDial/main/assets/banner.png" alt="Touch That Dial" loading="lazy"></a><h3>Touch That Dial</h3><p>A tray app that turns a volume knob into a Game/Chat mix crossfader.</p><nav><a class="main" href="https://github.com/MicrophoneAssassin/TouchThatDial/releases/latest">Download</a><a href="https://github.com/MicrophoneAssassin/TouchThatDial">View on GitHub</a></nav></article><article><a class="pic" href="https://github.com/MicrophoneAssassin/FourOnTheFloor"><img src="https://raw.githubusercontent.com/MicrophoneAssassin/FourOnTheFloor/main/docs/banner.png" alt="Four on the Floor" loading="lazy"></a><h3>Four on the Floor</h3><p>An instant-on house music groovebox. Play it from a MIDI pad controller, keyboard, mouse or phone.</p><nav><a class="main" href="https://github.com/MicrophoneAssassin/FourOnTheFloor/releases/latest">Download</a><a href="https://github.com/MicrophoneAssassin/FourOnTheFloor">View on GitHub</a></nav></article><article><a class="pic" href="https://github.com/MicrophoneAssassin/to-dune-list"><img src="https://raw.githubusercontent.com/MicrophoneAssassin/to-dune-list/main/docs/banner.png" alt="To-Dune List" loading="lazy"></a><h3>To-Dune List</h3><p>A checklist and notepad that floats over Dune: Awakening, solo or shared with friends.</p><nav><a class="main" href="https://github.com/MicrophoneAssassin/to-dune-list/releases/latest">Download</a><a href="https://github.com/MicrophoneAssassin/to-dune-list">View on GitHub</a></nav></article></div><h2>Game mods</h2><div class="grid"><article><a class="pic" href="https://github.com/MicrophoneAssassin/bobquest"><img src="https://raw.githubusercontent.com/MicrophoneAssassin/bobquest/main/docs/banner.webp" alt="Bobquest" loading="lazy"></a><h3>Bobquest</h3><p>A Minecraft 1.21.1 RPG mod: skills, perk trees, towns, dungeons and exploration for a small server.</p><nav><a class="main" href="https://github.com/MicrophoneAssassin/bobquest/releases/latest">Download</a><a href="https://github.com/MicrophoneAssassin/bobquest">View on GitHub</a></nav></article><article><a class="pic" href="https://github.com/MicrophoneAssassin/GreasyBoys"><img src="https://raw.githubusercontent.com/MicrophoneAssassin/GreasyBoys/main/docs/cards_ricky.png" alt="Greasy Boys" loading="lazy"></a><h3>Greasy Boys</h3><p>Four trailer-park characters for Slay the Spire 2, built for co-op.</p><nav><a class="main" href="https://github.com/MicrophoneAssassin/GreasyBoys/releases/latest">Download</a><a href="https://github.com/MicrophoneAssassin/GreasyBoys">View on GitHub</a></nav></article><article><a class="pic" href="https://github.com/MicrophoneAssassin/Chevron-9"><span>Chevron 9</span></a><h3>Chevron 9</h3><p>A Stargate-themed Minecraft 1.21.1 mod: run missions from the SGC and dial alien worlds.</p><nav><a href="https://github.com/MicrophoneAssassin/Chevron-9">View on GitHub</a></nav></article><article><a class="pic" href="https://github.com/MicrophoneAssassin/TallTales"><span>TallTales</span></a><h3>TallTales</h3><p>Townsfolk in Bobquest who talk back. In progress.</p><nav><a href="https://github.com/MicrophoneAssassin/TallTales">View on GitHub</a></nav></article></div><h2>Hardware</h2><div class="grid"><article><a class="pic" href="https://github.com/MicrophoneAssassin/LogNet"><img src="https://raw.githubusercontent.com/MicrophoneAssassin/LogNet/main/docs/screenshots/arcade.jpg" alt="LogNet" loading="lazy"></a><h3>LogNet</h3><p>An offline arcade and camp hub on an ESP32-S3. It runs its own Wi-Fi and phones play in the browser.</p><nav><a href="https://github.com/MicrophoneAssassin/LogNet">View on GitHub</a></nav></article></div>
+<footer>Game mods are unofficial fan projects, not affiliated with or endorsed by the owners of the games or shows.</footer>
+</main>
+</body>
+</html>
