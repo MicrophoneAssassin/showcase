@@ -34,7 +34,7 @@ Path(__file__).with_name("index.html").write_text(f"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Things we've built</title>
+<title>Projects</title>
 <style>
 :root {{ color-scheme: light dark; --bg:#f6f5f2; --card:#fff; --ink:#1d1d1f; --mute:#62626a; --line:#e2e0da; --accent:#3457d5; }}
 @media (prefers-color-scheme: dark) {{ :root {{ --bg:#141416; --card:#1e1e22; --ink:#eee; --mute:#a5a5ad; --line:#303036; --accent:#8aa2ff; }} }}
@@ -57,7 +57,7 @@ footer {{ margin-top:40px; color:var(--mute); font-size:.85rem; }}
 </head>
 <body>
 <main>
-<h1>Things we've built</h1>
+<h1>Projects</h1>
 {sections}
 <footer>Game mods are unofficial fan projects, not affiliated with or endorsed by the owners of the games or shows.</footer>
 </main>
